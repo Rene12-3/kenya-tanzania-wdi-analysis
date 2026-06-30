@@ -1,0 +1,3 @@
+country,model,intercept,slope_percentage_points_per_year,r_squared,forecast_2030_percent
+Kenya,Linear trend: electricity access ~ year,-5069.821758436827,2.5407415630550036,0.8826716931226684,87.88361456483108
+Tanzania,Linear trend: electricity access ~ year,-2764.5624157842817,1.3866939364773194,0.8908957751208253,50.42627526467686

@@ -1,0 +1,28 @@
+WDI Kenya vs Tanzania analysis summary
+==========================================
+
+Research question:
+Does faster infrastructure access translate into stronger development outcomes?
+
+Indicators analyzed:
+- Access to electricity (% of population)
+- GDP growth (annual %)
+- Individuals using the Internet (% of population)
+- Life expectancy at birth, total (years)
+
+Latest values:
+- Kenya: Access to electricity (% of population) = 76.20 (2023)
+- Tanzania: Access to electricity (% of population) = 42.70 (2021)
+- Kenya: GDP growth (annual %) = 4.70 (2024)
+- Tanzania: GDP growth (annual %) = 5.50 (2024)
+- Kenya: Individuals using the Internet (% of population) = 40.80 (2024)
+- Tanzania: Individuals using the Internet (% of population) = 31.20 (2024)
+- Kenya: Life expectancy at birth, total (years) = 63.83 (2024)
+- Tanzania: Life expectancy at birth, total (years) = 67.21 (2024)
+
+Model result:
+- Kenya: electricity access rises by about 2.54 percentage points per year; 2030 forecast = 87.9% (R-squared 0.88).
+- Tanzania: electricity access rises by about 1.39 percentage points per year; 2030 forecast = 50.4% (R-squared 0.89).
+
+Interpretation:
+Kenya shows a stronger infrastructure-access trajectory, while Tanzania's available health and growth signals are steadier. The model supports the trend story, but not causality.

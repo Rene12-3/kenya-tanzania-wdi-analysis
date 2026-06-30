@@ -1,0 +1,9 @@
+country_code,country,indicator_code,indicator,year,value,source
+TZA,Tanzania,EG.ELC.ACCS.ZS,Access to electricity (% of population),2021,42.7,Fallback WDI-derived research dataset
+KEN,Kenya,EG.ELC.ACCS.ZS,Access to electricity (% of population),2023,76.2,Fallback WDI-derived research dataset
+KEN,Kenya,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,40.8,Fallback WDI-derived research dataset
+TZA,Tanzania,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,5.5,Fallback WDI-derived research dataset
+TZA,Tanzania,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,31.2,Fallback WDI-derived research dataset
+KEN,Kenya,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,4.7,Fallback WDI-derived research dataset
+KEN,Kenya,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2024,63.83,Fallback WDI-derived research dataset
+TZA,Tanzania,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2024,67.21,Fallback WDI-derived research dataset

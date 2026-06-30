@@ -1,0 +1,43 @@
+country_code,country,indicator_code,indicator,year,value,source
+KEN,Kenya,EG.ELC.ACCS.ZS,Access to electricity (% of population),1995,4.5,Fallback WDI-derived research dataset
+KEN,Kenya,EG.ELC.ACCS.ZS,Access to electricity (% of population),2000,15.4,Fallback WDI-derived research dataset
+KEN,Kenya,EG.ELC.ACCS.ZS,Access to electricity (% of population),2005,26.0,Fallback WDI-derived research dataset
+KEN,Kenya,EG.ELC.ACCS.ZS,Access to electricity (% of population),2010,19.2,Fallback WDI-derived research dataset
+KEN,Kenya,EG.ELC.ACCS.ZS,Access to electricity (% of population),2015,41.6,Fallback WDI-derived research dataset
+KEN,Kenya,EG.ELC.ACCS.ZS,Access to electricity (% of population),2020,71.5,Fallback WDI-derived research dataset
+KEN,Kenya,EG.ELC.ACCS.ZS,Access to electricity (% of population),2023,76.2,Fallback WDI-derived research dataset
+TZA,Tanzania,EG.ELC.ACCS.ZS,Access to electricity (% of population),1995,7.2,Fallback WDI-derived research dataset
+TZA,Tanzania,EG.ELC.ACCS.ZS,Access to electricity (% of population),2000,8.7,Fallback WDI-derived research dataset
+TZA,Tanzania,EG.ELC.ACCS.ZS,Access to electricity (% of population),2005,13.8,Fallback WDI-derived research dataset
+TZA,Tanzania,EG.ELC.ACCS.ZS,Access to electricity (% of population),2010,14.8,Fallback WDI-derived research dataset
+TZA,Tanzania,EG.ELC.ACCS.ZS,Access to electricity (% of population),2015,26.2,Fallback WDI-derived research dataset
+TZA,Tanzania,EG.ELC.ACCS.ZS,Access to electricity (% of population),2020,39.9,Fallback WDI-derived research dataset
+TZA,Tanzania,EG.ELC.ACCS.ZS,Access to electricity (% of population),2021,42.7,Fallback WDI-derived research dataset
+KEN,Kenya,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2019,5.1,Fallback WDI-derived research dataset
+KEN,Kenya,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2020,-0.3,Fallback WDI-derived research dataset
+KEN,Kenya,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2021,7.6,Fallback WDI-derived research dataset
+KEN,Kenya,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2022,4.9,Fallback WDI-derived research dataset
+KEN,Kenya,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2023,5.7,Fallback WDI-derived research dataset
+KEN,Kenya,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,4.7,Fallback WDI-derived research dataset
+TZA,Tanzania,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2019,7.0,Fallback WDI-derived research dataset
+TZA,Tanzania,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2020,4.8,Fallback WDI-derived research dataset
+TZA,Tanzania,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2021,4.9,Fallback WDI-derived research dataset
+TZA,Tanzania,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2022,4.7,Fallback WDI-derived research dataset
+TZA,Tanzania,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2023,5.2,Fallback WDI-derived research dataset
+TZA,Tanzania,NY.GDP.MKTP.KD.ZG,GDP growth (annual %),2024,5.5,Fallback WDI-derived research dataset
+KEN,Kenya,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,40.8,Fallback WDI-derived research dataset
+TZA,Tanzania,IT.NET.USER.ZS,Individuals using the Internet (% of population),2024,31.2,Fallback WDI-derived research dataset
+KEN,Kenya,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2014,61.99,Fallback WDI-derived research dataset
+KEN,Kenya,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2019,62.94,Fallback WDI-derived research dataset
+KEN,Kenya,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2020,61.6,Fallback WDI-derived research dataset
+KEN,Kenya,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2021,61.23,Fallback WDI-derived research dataset
+KEN,Kenya,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2022,63.55,Fallback WDI-derived research dataset
+KEN,Kenya,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2023,63.65,Fallback WDI-derived research dataset
+KEN,Kenya,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2024,63.83,Fallback WDI-derived research dataset
+TZA,Tanzania,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2014,63.36,Fallback WDI-derived research dataset
+TZA,Tanzania,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2019,66.01,Fallback WDI-derived research dataset
+TZA,Tanzania,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2020,66.77,Fallback WDI-derived research dataset
+TZA,Tanzania,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2021,66.13,Fallback WDI-derived research dataset
+TZA,Tanzania,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2022,66.88,Fallback WDI-derived research dataset
+TZA,Tanzania,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2023,67.0,Fallback WDI-derived research dataset
+TZA,Tanzania,SP.DYN.LE00.IN,"Life expectancy at birth, total (years)",2024,67.21,Fallback WDI-derived research dataset

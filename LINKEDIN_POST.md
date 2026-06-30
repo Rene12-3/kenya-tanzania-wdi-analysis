@@ -29,8 +29,7 @@ becomes human development.
 The project includes the Python code, cleaned data, model results, research
 report and PowerPoint presentation.
 
-GitHub: [ADD YOUR REPOSITORY LINK]
+GitHub: https://github.com/Rene12-3/kenya-tanzania-wdi-analysis
 
 #Python #DataAnalysis #WorldBank #Kenya #Tanzania #DataVisualization
 #EconomicDevelopment #PortfolioProject
-
